@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio de Igor Vinicius</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="./img/principal.jpg">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+    <!-- Estilos importados-->
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <!-- Fontes personalizadas -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;700;900&family=Lato:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+  <!-- Meta tag para descrição do site -->
+  <meta name="description" content="Meu Portfólio - CodeMaster Dev">
+</head>
+<body>
+  <!-- Navegação -->
+  <nav>
+    <ul class="navlist">
+      <li class="active"><a href="#home">Início</a></li>
+      <li><a href="#about">Sobre</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#projects">Projetos</a></li>
+      <li><a href="#contact">Contato</a></li>
+    </ul>
+  
+    <div>
+      <ul class="social-network">
+        <li>
+          <div id="switch" onclick="toggleMode()">
+            <button></button>
+            <span></span>
+          </div>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/igor-vinicius-santos-vicente-81663128b/" target="_blank">
+            <figure id="fig1"></figure>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/igorViniciws" target="_blank">
+            <figure id="fig2"></figure>
+          </a>
+        </li>
+      </ul>
+    </div>
+  
+    <!-- Ícone do menu mobile -->
+    <div class="bx bx-menu" id="menu-icon"></div>
+  </nav>
+
+  <!-- Conteúdo principal -->
+  <main>
+    <!-- Seção Home -->
+    <section id="home" class="home">
+      <div class="home-presentation">
+        <p class="my-name">Eu sou </p>
+        <h1 id="name">Igor Vinicius</h1>
+        <h1 id="last-name">VINICIUS</h1>
+        <h3>Desenvolvedor Web e mobile <span><strong>|</strong> Full-stack</span></h3>
+        <div class="button">
+          <a href="#projects" class="project-button">Projetos</a>
+          <a href="#contact" class="contact-button">Contato</a>
+        </div>
+      </div>
+     <img class="home-mac" src="./img/HomeFt2.jpg" alt="laptop">
+
+    </section>
+
+    <!-- Seção Sobre Mim -->
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="./assets/MySelf2.png" alt="">
+      </div>
+      <div class="about-text">
+        <h2><span>SOBRE</span> MIM</h2>
+        <p>
+          Sou desenvolvedor Full stack, focado em criar soluções completas, eficientes e que realmente funcionam na prática. Minha jornada na programação começou pela curiosidade de entender como tudo se conecta.
+          Ao longo do caminho, passei a enxergar a programação não só como código, mas como uma forma de resolver problemas reais. Gosto de entender o contexto, pensar na melhor solução e transformar ideias em sistemas bem estruturados, claros e funcionais.
+        </p>
+        <p>
+          Como desenvolvedor, meu objetivo é construir aplicações web e mobile que entreguem uma boa experiência ao usuário, otimizem processos e economizem tempo. Acredito que tecnologia bem aplicada simplifica a vida, automatiza o que é repetitivo e abre espaço para o que realmente importa.
+        </p>
+        <button class="button-cv">
+          <a href="./assets/cv.pdf" download="CV -  Igor Vinicius" class="btn-cv"> Download CV</a>
+        </button>
+      </div>
+      <img src="./img/balls.svg" alt="balls" class="balls">
+    </section>
+
+    <!-- Seção Habilidades -->
+    <section class="skills" id="skills">
+      <div class="line"></div>
+      <div class="tech">
+        <h2>TECNOLOGIAS</h2>
+        <div class="techs">
+          <div class="card">
+            <img src="./img/js-icon.svg" alt="icone html">
+            <p>JavaScript</p>
+          </div>
+          <div class="card">
+            <img src="./img/icons8-dart-language-50.png" alt="icone css">
+            <p>Dart</p>
+          </div>
+          <div class="card">
+            <img src="./img/python-icon.svg" alt="icone javascript">
+            <p>Python</p>
+          </div>
+          <div class="card">
+            <img src="./img/sql-icon.svg" alt="icone react.js">
+            <p>SQL</p>
+          </div>
+          <div class="card">
+            <img src="./img/react-js-icon.svg" alt="icone node.js">
+            <p>React.js</p>
+          </div>
+          <div class="card">
+            <img src="./img/node-js-icon.svg" alt="icone python">
+            <p>Node.js</p>
+          </div>
+          <div class="card">
+            <img src="img/flutter-svgrepo-com.svg" alt="icone sql">
+            <p>Flutter</p>
+          </div>
+          <div class="card">
+            <img src="./img/firebase-2.svg" alt="icone git">
+            <p>Firebase</p>
+          </div>
+        </div>
+      </div>
+      <div class="line"></div>
+      <div class="tool">
+        <h2>FERRAMENTAS</h2>
+        <div class="tools">
+          <div class="card">
+            <img src="./img/git-icon.svg" alt="icone github">
+            <p>Git</p>
+          </div>
+          <div class="card">
+            <img src="./img/github-icon.svg" alt="icone vscode">
+            <p>GitHub</p>
+          </div>
+          <div class="card">
+            <img src="./img/vs-code-icon.svg" alt="icone figma">
+            <p>VSCode</p>
+          </div>
+          <div class="card">
+            <img src="./img/figma-icon.svg" alt="icone notion">
+            <p>Figma</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Projetos -->
+<section id="projects" class="projects">
+  <div class="line"></div>
+
+  <div class="main-text">
+    <h2>Meus <span>Projetos</span></h2>
+  </div>
+
+  <!-- Container do carrossel -->
+  <div class="carousel-container">
+
+    <!-- Botões de navegação -->
+    <button class="carousel-button prev" aria-label="Projeto anterior">&#10094;</button>
+    <button class="carousel-button next" aria-label="Próximo projeto">&#10095;</button>
+
+    <!-- Slides do carrossel -->
+    <div class="carousel-slides">
+
+      <!-- Slide 1 — Visão geral -->
+      <div class="carousel-slide active">
+        <div class="row">
+          <img src="./img/closy-home.png" alt="ClosyApp visão geral">
+          <div class="layer">
+            <h5>ClosyApp</h5>
+            <p>
+              Case de produto focado em UX e fluxo mobile.  
+              App com assistente de IA para recomendação de outfits.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 — Autenticação -->
+      <div class="carousel-slide">
+        <div class="row">
+          <img src="./img/closy-login.png" alt="Tela de login ClosyApp">
+          <div class="layer">
+            <h5>Autenticação</h5>
+            <p>
+              Fluxo completo de login, cadastro e recuperação de senha  
+              com integração ao Firebase e login social.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 — Dashboard -->
+      <div class="carousel-slide">
+        <div class="row">
+          <img src="./img/closy-dashboard.png" alt="Dashboard ClosyApp">
+          <div class="layer">
+            <h5>Dashboard</h5>
+            <p>
+              Home com organização do guarda-roupa digital,  
+              navegação simples e acesso rápido às funções principais.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 — Cadastro de peças -->
+      <div class="carousel-slide">
+        <div class="row">
+          <img src="./img/closy-add-item.png" alt="Cadastro de peças ClosyApp">
+          <div class="layer">
+            <h5>Cadastro de Peças</h5>
+            <p>
+              Cadastro guiado por foto e categorias fixas  
+              para facilitar a recomendação de outfits.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 — SophIA -->
+      <div class="carousel-slide">
+        <div class="row">
+          <img src="./img/closy-sophia.png" alt="Assistente de IA SophIA">
+          <div class="layer">
+            <h5>SophIA — Assistente de IA</h5>
+            <p>
+              Coleta contexto de ocasião, estilo e clima  
+              para gerar combinações automáticas de roupas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 6 — Outfit gerado -->
+      <div class="carousel-slide">
+        <div class="row">
+          <img src="./img/closy-outfit.png" alt="Outfit gerado ClosyApp">
+          <div class="layer">
+            <h5>Outfit Gerado</h5>
+            <p>
+              Resultado visual da recomendação da IA,  
+              com opção de salvar ou descartar o look.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Seção de Contato -->
+    <section class="contact" id="contact">
+      <div class="contact-text">
+        <div class="main-text">
+          <h2>Entre em <span>contato</span></h2>
+        </div>
+      </div>
+      <div class="contact-form">
+        <!-- Serviço gratuito (formsubmit) que envia os dados para o e-mail descrito abaixo -->
+        <form id="contactForm">
+          <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+
+          <input type="email" id="email" name="email" placeholder="Digite seu melhor e-mail" required>
+
+          <textarea id="message" name="message" cols="35" rows="10" placeholder="Mensagem" required></textarea>
+
+          <input type="submit" value="Enviar" class="submit" required>
+        </form>
+        <!-- Mensagem de agradecimento (Após enviar formulário)-->
+        <div id="thankYouMessage" class="thank-you-message">
+          Obrigado! Aguarde nosso retorno!
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <section class="end">
+    <div class="last-text">
+      <p>© 2025 — Igor Vinicius. Todos os direitos reservados.</p>
+
+    <div class="top">
+      <!-- Seta adicionada do serviço: boxicons -->
+      <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+
+  </section>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script type="module" src="firebase.js"></script>
+  
+</body>
+</html>
+
